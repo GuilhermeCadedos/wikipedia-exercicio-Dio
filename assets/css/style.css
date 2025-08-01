@@ -1,0 +1,94 @@
+body,
+html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul {
+    list-style: none;
+    padding-left: 5px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+.bar {
+    background-color: #f9f9fb;
+    padding: 15px;
+    border-top: solid 1px #cdcdcd;
+    border-bottom: solid 1px #cdcdcd;
+}
+
+.bar nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.esquerda {
+    margin-left: 10px;
+}
+
+.bar nav ul {
+    display: flex;
+    width: 100%;
+    justify-content: flex-start;
+    /* Alinha tudo à esquerda inicialmente */
+    align-items: center;
+}
+
+.bar nav ul>li:first-child {
+    /* Estilo para o primeiro LI (Artigo) se precisar */
+}
+
+.bar nav ul>li:nth-child(2) {
+    /* Estilo para o segundo LI (Discussão) se precisar */
+}
+
+.bar nav ul>li:last-child>ul {
+    /* Estilo para a UL dos itens da direita */
+    display: flex;
+    gap: 12px;
+    /* Espaçamento entre os itens da direita */
+    margin: 0;
+    /* Remove margens padrão */
+    padding: 0;
+    /* Remove paddings padrão */
+}
+
+
+.content {
+    max-width: 1440px;
+    margin: auto;
+    grid-gap: 3rem;
+    display: grid;
+    gap: 3rem;
+    grid-template-areas: "sidebar main anchors";
+    grid-template-columns: minmax(0, 15rem) minmax(0, 2.5fr) minmax(0, 15rem);
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.footer {
+    min-height: 100px;
+    border-top: solid 1px #cdcdcd;
+    font-size: 12px;
+    margin-left: 50px;
+}
+
+.anchors {
+    border-left: solid 1px #cdcdcd;
+    padding-left: 15px;
+}
+
+.sidebar {
+    border-right: solid 1px #cdcdcd;
+}
+
+figure {
+    text-align: center;
+}
